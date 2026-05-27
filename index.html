@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Rohid Safi">
+    <title>Formulair Bancaire | rohid safi</title>
+    <link rel="stylesheet" href="assets/style/style.css">
+</head>
+<body>
+    <main>
+        <header>
+            <h1>Formulaire Bancaire</h1>
+        </header>
+        <section>
+            <form action="" method="POST" id="bankForm">
+            <table>
+                <tr>
+                    <td>Nom :</td>
+                    <td><input type="text" name="nom"></td>
+                    <td id="nomError" class="error"></td>
+                </tr>
+                <tr>
+                    <td>Prénom :</td>
+                    <td><input type="text" name="prenom"></td>
+                    <td id="prenomError" class="error"></td>   
+                </tr>
+                <tr>
+                    <td>Date de Naissance :</td>
+                    <td><input type="text" name="date_naissance"></td>
+                    <td id="dateNaissanceError" class="error"></td>
+                </tr>
+                <tr>
+                    <td>Email :</td>
+                    <td><input type="input" name="email"></td>
+                    <td id="emailError" class="error"></td>
+                </tr>
+                <tr>
+                    <td>Code Confidentiel :</td>
+                    <td><input type="text" name="code_confidentiel" placeholder="FR12345ABCx"></td>
+                    <td id="codeConfidentielError" class="error"></td>
+                </tr>
+                <tr>
+                    <td class="tdClose"><button type="submit" value="Envoyer">Envoyer</button></td>
+                    <td><button type="button" value="Annuler" name="" id="" onclick="resetForm()">Annuler</button></td>
+                </tr>
+            </table>
+            
+        </form>
+        </section>
+
+        <div class="model hideModel" id="successModal">
+                <a class="x" id="x">x</a>
+                <div class="model-header">
+                    <h2>Formulaire Bancaire</h2>
+                </div>
+                <div class="model-body">
+                    <p>Vous donnees sont valides, elles vont être transmises sur nos serveurs pour traitement.</p>
+                    <p>nouvelles donnees ravis de vous compter parmi nos nouveaux clients.</p>
+                </div>
+                <div class="model-footer">
+                    <a class="close-btn" id="x">Fermer</a>
+                </div>
+            </div>
+        </div>
+    </main>
+    <script src="assets/js/script.js"></script>
+</body>
+</html>

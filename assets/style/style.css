@@ -1,0 +1,152 @@
+@import url('https://fonts.googleapis.com/css2?family=Black+Ops+One&display=swap');
+body {
+    max-width: 90%;
+    margin: 0 auto;
+    background-image: url('../media/fond.png');
+    color: #157038;
+}
+header {
+    text-align: center;
+    margin-bottom: 20px;
+     font-family: "Black Ops One", cursive;
+    font-weight: 400;
+    font-style: normal;
+    border: 1px solid black;
+    margin-top: -2px;
+    background-color: rgba(128, 128, 128, 0.719);
+}
+h1 {
+    font-size: 2.5em;
+   
+    margin: 0; 
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid black;
+    background-color: #8e8884ce;
+    font-family: Arial, sans-serif;
+    font-weight: bolder;
+    font-size: 12px;
+    color: #005a32;
+}
+tr, td {
+    border: 1px solid black;
+}
+tr:nth-child(odd) {
+    background-color: #97918d;
+}
+td {
+    padding: 10px;
+    width: 30%;
+    padding-bottom: 40px;
+    
+}
+td:nth-child(2) {
+    text-align: center;
+}
+
+td input {
+    height: 24px;
+    width: 50%;
+    padding: 8px;
+    border: #005a32 solid 2px;
+    
+    box-sizing: border-box;
+}
+
+button {
+    background-color: #005a32;
+    color: rgb(218, 203, 203);
+    border: 1px solid #fff;
+    border-radius: 5px;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 14px;
+    height: 24px;
+    width: 80px;
+    font-size: 12px;
+    padding: 0px 10px;
+}
+button:hover {
+    background-color: #004d28;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+.error {
+    color: rgb(126, 24, 24);
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.model{
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 10px 18px 1000px rgba(0, 0, 0, 0.925);
+    z-index: 1000;
+    font-size: 14px;
+    color: black;
+}
+.x{
+    position: absolute;
+    top: 14px;
+    right: 19px;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: bold;
+    color: lightblue;
+}
+.close-btn {
+    float: right;
+    color: lightblue;
+    cursor: pointer;
+}
+.model-header {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    margin-right: 35px;
+    margin-left: 35px;
+    background-color: rgb(184, 178, 178);
+
+    text-align: center;
+    border: 1px solid black;
+}
+.model-header h2 {
+     font-family: 'black ops one';
+    font-size: 35px;
+    color: #049151;
+    margin: 2px 0;
+}
+
+.model-body {
+     text-align: center;
+    font-size: 14px;
+}
+.model-footer {
+    margin-top: 40px;
+}
+
+.hideModel {
+    display: none;
+}
+.tdClose {
+    text-align: center;
+}
+.overlay {
+  position: fixed;
+  display: none;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.658);
+  z-index: 2;
+  cursor: pointer;
+}
